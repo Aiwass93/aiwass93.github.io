@@ -14,7 +14,7 @@ I've been using Artix Linux (Runit) for about a year now, with [Luke Smith](http
 
 I’m not interested in politics or any political party or ideology. I see politics mainly as something to make fun and it's dangerous to take anything of it seriously.
 
-\-\-\-\-\-\-\-\-\-\-\-
+\-\----\-\-\--\-\-
 
 ### Things I like:
 
@@ -35,7 +35,7 @@ Piracy
 
 Feel of boredom, anxiety or fear
 
-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-
+\-\-\-\-\---\-\-\-\--\-\-------\-
 
 ### Things I don't like:
 
@@ -43,7 +43,7 @@ Video games. **It only take you away from real pleasure**, take it from a hedoni
 
 Some kinds of films: like Possession (1981), Funeral Parade of Roses (1969). their directors might think they're smarter than the audience and I refuse to accept this kind of humiliation.
 
-\-\-\-\-\-\-\-\-
+--\-\-\---\-
 
 ### The origin of my names
 
