@@ -56,9 +56,6 @@ A <a href="https://www.slsknet.org/news/node/1">Soulseek</a> client, works bette
 Z-library: [z-library.website](https://z-library.website/)
 One of the best site for reading and downloading books. note that its domain changes often and there's also lots of scam sites. verify the link before download files.
 
-Anna’s Archive: [annas-archive.gl](https://annas-archive.gl/)
-One of the best site for downloading books. note that its domain also changes very often.
-
 ## Information
 
 PsychonautWiki: [psychonautwiki.org](https://psychonautwiki.org/wiki/Main_Page)
