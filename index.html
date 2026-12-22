@@ -5,50 +5,27 @@ title: John the mother
 <h1>Mommy</h1>
 <p>Hi this is my personal website</p>
 <p><a href="/about.html">about</a> / <a href="/links.html">links</a> / <a href="/gallery/">gallery</a> / <a href="/feed.xml">feed</a></p>
-<section id="get-to-know-me" aria-labelledby="get-to-know-me-title">
-<h2 id="get-to-know-me-title">Get to know me quickly</h2>
+<h2>Get to know me quickly</h2>
 <div id="quick-intro">
-<details id="quick-music" name="quick-intro">
-<summary>Listen to my music</summary>
-{% assign music_url = "https://file.garden/avUBVV4dX3xkVEa6/moan.mp3" %}
-<audio controls preload="none" src="{{ music_url }}" style="max-width:100%">
-<a href="{{ music_url }}">Listen to my music</a>
-</audio>
-</details>
+<details name="quick-intro"><summary>Listen to my music</summary><audio controls preload="none" src="https://file.garden/avUBVV4dX3xkVEa6/moan.mp3"></audio></details>
 <span aria-hidden="true">/</span>
-<details id="quick-artwork" name="quick-intro">
-<summary>see my artwork</summary>
-{% include image.html src="/assets/images/tall-koishi-kkhta.jpg" %}
+<details name="quick-intro"><summary>see my artwork</summary>{% include image.html src="/assets/images/tall-koishi-kkhta.jpg" %}</details>
+<span aria-hidden="true">/</span>
+<details name="quick-intro" ontoggle="this.open || pick()"><summary>random fun facts</summary>
+{% for fact in site.fun_facts %}<div class="fact"{% unless forloop.first %} hidden{% endunless %}>{{ fact.content | markdownify }}</div>{% endfor %}
 </details>
-{% if site.fun_facts.size > 0 %}<span aria-hidden="true">/</span>
-<details id="quick-facts" name="quick-intro">
-<summary>random fun facts</summary>
-{% for fact in site.fun_facts %}<div{% unless forloop.first %} hidden{% endunless %}>{{ fact.content | markdownify }}</div>{% endfor %}
-</details>{% endif %}
 </div>
-</section>
 <script>
-{
-  const panel = document.getElementById('quick-facts');
-  const facts = document.querySelectorAll('#quick-facts > div');
-  const select = () => {
-    const selected = Math.floor(Math.random() * facts.length);
-    facts.forEach((fact, index) => { fact.hidden = index !== selected; });
-  };
-  select();
-  panel?.addEventListener('toggle', () => {
-    if (!panel.open) select();
-  });
-}
+const facts = document.querySelectorAll('.fact');
+const pick = () => { const n = Math.floor(Math.random() * facts.length); facts.forEach((fact, i) => fact.hidden = i !== n); };
+pick();
 </script>
 <h2>Articles</h2>
 <p>{% for post in site.posts limit:4 %}<a href="{{ post.url }}">{{ post.title | escape }}</a><br>{% endfor %}
 ......<br>
 <a href="/articles/">click here to see all articles</a></p>
-<section id="buttons" aria-labelledby="buttons-title">
-<h2 id="buttons-title">Buttons</h2>
+<h2>Buttons</h2>
 <p>This is this site's button, sorry it isn't the standard 88×31 size I'll draw a new one later (feel free to link it btw!)</p>
 <p><a href="/"><img src="/assets/buttons/cool-site-here.gif" alt="aiwass93.github.io: cool site here!" width="170" height="154"></a></p>
-{% if site.data.buttons.size > 0 %}<p id="button-wall">{% for button in site.data.buttons %}<a href="{{ button.link | escape }}"><img src="/assets/buttons/{{ button.image | escape }}" alt="{{ button.title | escape }}" title="{{ button.title | escape }}" width="{{ button.width }}" height="{{ button.height }}" loading="lazy"></a>
-{% endfor %}</p>{% endif %}
-</section>
+<p id="button-wall">{% for button in site.data.buttons %}<a href="{{ button.link | escape }}"><img src="/assets/buttons/{{ button.image | escape }}" alt="{{ button.title | escape }}" title="{{ button.title | escape }}" width="{{ button.width }}" height="{{ button.height }}" loading="lazy"></a>
+{% endfor %}</p>
