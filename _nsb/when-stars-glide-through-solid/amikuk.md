@@ -18,5 +18,4 @@ More than a piece of flesh
 `2:04` You lie beside me
 
 ### note
-the lines from 1:37 are not on the lyric sheet
 the amikuk is a Yup'ik creature that swims through the earth and jumps through people

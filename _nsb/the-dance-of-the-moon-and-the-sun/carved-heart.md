@@ -14,7 +14,4 @@ confidence: certain
 `0:19` The face you won't forget
 `0:23` You can't run far away
 `0:29` Her voice from the grave
-`0:33` Is† calling you back, always
-
-### note
-† sung, but not on the lyric sheet
+`0:33` Is calling you back, always

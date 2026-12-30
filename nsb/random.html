@@ -1,0 +1,19 @@
+---
+permalink: /nsb/random/
+---
+<!doctype html>
+<html lang=en>
+<meta charset=utf-8>
+<meta name=viewport content="width=device-width">
+<meta name=robots content=noindex>
+<title>random song</title>
+<noscript><p>this needs JavaScript, <a href="/nsb/">pick one yourself</a></p></noscript>
+<script>
+const songs = {{ site.data.nsb_random | jsonify }};
+let seen = [];
+try { seen = JSON.parse(sessionStorage.seen || '[]'); } catch {}
+const tier = songs[Math.random() < .6 ? 'top' : 'rest'], fresh = tier.filter(song => !seen.includes(song));
+const pool = fresh.length ? fresh : tier, song = pool[Math.floor(Math.random() * pool.length)];
+try { sessionStorage.seen = JSON.stringify([...seen, song]); } catch {}
+location.replace(`/nsb/${song}/#compare`);
+</script>

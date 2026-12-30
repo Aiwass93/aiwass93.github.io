@@ -4,7 +4,7 @@ title: "Dead Horses"
 artist: "Natural Snow Buildings"
 album: "The Winter Ray"
 source: transcription
-confidence: medium
+confidence: high
 elsewhere: "Genius, 2026-12"
 ---
 `13:09` He has killed his beautiful bride

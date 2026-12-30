@@ -4,7 +4,7 @@ title: "Dead Horses (By the Sea)"
 artist: "Natural Snow Buildings"
 album: "The Winter Ray"
 source: reference
-confidence: medium
+confidence: high
 elsewhere: "Genius, 2026-12"
 ---
 `0:07` The preacher blessed my bullets

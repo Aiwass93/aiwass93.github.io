@@ -4,7 +4,7 @@ title: "The Desert Has Eyes"
 artist: "Natural Snow Buildings"
 album: "The Snowbringer Cult"
 source: transcription
-confidence: medium
+confidence: high
 elsewhere: "Genius, 2026-12"
 ---
 `0:16` The desert has eyes, the desert has ears

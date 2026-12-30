@@ -6,13 +6,26 @@ html{background:var(--bg);color:var(--fg);font-family:var(--font);font-size:var(
 :is(a,summary){color:var(--link)}a:visited{color:var(--visited)}:is(a,summary):hover{color:var(--hover)}
 #button-wall{display:flex;flex-wrap:wrap;gap:4px}#button-wall img{display:block}
 blockquote{--end:40px}
+#blur{display:none}:root:has(#blur>:not(:checked)){--look:none}
 @media screen and (forced-colors:none){
 html{-webkit-text-stroke-width:var(--stroke)}
 :is(h1,h2,h3,h4,h5,h6,b,strong,th){-webkit-text-stroke-width:calc(var(--stroke) + var(--emph))}
+h1>#blur{display:inline;margin-left:.5em;font-size:1rem;white-space:nowrap;-webkit-text-stroke-width:var(--stroke)}
 :is(body,body :has(img,audio,video),body>details,body :has(img,audio,video)>details)>:not(details,svg,img,audio,video,:has(img,audio,video)){filter:var(--look);&:is(p,h1,h2,h3,h4,h5,h6,ul,ol,dl,dt,dd,li,blockquote,pre,div,section,article,figcaption,table,hr,address){transform:scaleX(var(--narrow));transform-origin:0 0;margin-right:calc(var(--end,0px) + (var(--narrow) - 1) / var(--narrow) * 100%)}}
 }
 </style>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><filter id="look" color-interpolation-filters="sRGB"><feOffset dx="-.6" dy="-.6" result="a"/><feComposite in="SourceGraphic" in2="a" operator="arithmetic" k2=".5" k3=".5"/><feGaussianBlur stdDeviation="0.6" result="p"/><feImage href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAIAAAACACAIAAABMXPacAAABFklEQVR42u3VMQEDQQwEsSWwUAzFUMy/TRkGf426QTDKXfYyl170953b7GY2Xf2gc5OdzKSjH3Su2WaaVj9oL2YAA7yYAQzwZQYwQDOAAZoBDNAMYIBmAAM0AxigGcAAzQAGaAYwQDOAAZoBDNAMYIBmAAM0AxigGcAAzQAGaAYwQDOAAZoBDNAMYIBmAAM0AxigGcAAzQAGaAYwQDOAAZoBDNAMYIBmAAM0AxjAAC9mAAO8mAEM8GUGMEAzgAGaAQzQDGCAZgADNAMYoBnAAM0ABmgGMEAzgAGaAQzQDGCAZgADNAMYoBnAAM0ABmgGMEAzgAGaAQzQDGCAZgADNAMYoBnAAM0ABmgGMEAzgAGaAQzQ//4B8TyBwyL/s9MAAAAASUVORK5CYII=" width="64" height="64" preserveAspectRatio="none"/><feTile/><feDisplacementMap in="p" scale="4" xChannelSelector="R" yChannelSelector="G"/><feGaussianBlur stdDeviation="0.6" result="q"/><feOffset dx="-.6" dy="-.6" result="b"/><feComposite in="q" in2="b" operator="arithmetic" k2=".5" k3=".5"/></filter></svg>
+<label id="blur"><input type="checkbox" checked> blur</label>
+<script>
+{
+  const box = document.querySelector('#blur>input');
+  const load = () => { try { box.checked = localStorage.blur !== '0'; } catch {} };
+  load();
+  addEventListener('pageshow', load);
+  addEventListener('DOMContentLoaded', () => document.querySelector('h1')?.append(box.parentElement));
+  box.onchange = () => { try { localStorage.blur = +box.checked; } catch {} };
+}
+</script>
 <script type="module">
 const cjk = new Highlight(), texts = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT);
 for (let node; node = texts.nextNode();)

@@ -4,7 +4,7 @@ title: "The Bones of a Raven's Meal"
 artist: "Natural Snow Buildings"
 album: "Tracks on the Bloody Snow"
 source: transcription
-confidence: medium
+confidence: high
 elsewhere: "Ultimate Guitar, 2026-12"
 ---
 `0:43` As a child I thought my flesh and my blood ~~All the children fell into red flesh and red blood~~

@@ -7,7 +7,7 @@ code{font:inherit}
 #lyrics{position:relative;width:fit-content}
 #lyrics del{position:absolute;left:100%;margin-left:2.5em;white-space:nowrap}
 #lyrics #sources del{text-decoration:none}
-body:not(:has(#times[open])) #lyrics code,body:not(:has(#elsewhere[open])) :is(#lyrics del,#sources){display:none}
+body:not(:has(#times[open])) #lyrics code,body:not(:has(#elsewhere[open])) :is(#lyrics del,#sources),body:has(#elsewhere[open]) #times{display:none}
 </style>
 {% assign parts = content | split: "<h3" %}<h1>{{ page.title | escape }}</h1>
 <p>{{ page.artist | escape }}, <a href="..">{{ page.album | escape }}</a><br>
@@ -29,3 +29,6 @@ why:
 {% if page.elsewhere %}<span aria-hidden="true">/</span>
 <details id="elsewhere"><summary>compare with other versions online</summary></details>{% endif %}
 </div>
+{% if page.elsewhere %}<script>
+if (location.hash === '#compare') document.getElementById('elsewhere').open = true;
+</script>{% endif %}
