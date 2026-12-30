@@ -1,0 +1,19 @@
+---
+layout: default
+title: ALL NSB LYRICS TRANSCRIPTION
+permalink: /nsb/
+---
+{% assign songs = site.nsb | where: "layout", "song" %}{% assign albums = site.nsb | where: "layout", "album" | sort: "year", "last" %}
+<h1>ALL NSB LYRICS TRANSCRIPTION</h1>
+<p>THE Project of transcribing ALL lyrics, samples, and providing sources of Natural Snow Buildings and related project (TwinSisterMoon)</p>
+<p>All songs, arts, interview transcripts were downloaded from <a href="https://fs.battlegodsworshippers.com/nsb/">Samantha's site</a></p>
+<p>My first language is not english or french, mistakes are possible and expected, corrections are welcomed</p>
+<p>{{ songs | size }} songs:<br>
+{% for tag in site.data.nsb %}{% assign bysource = songs | where: "source", tag.key | size %}{% assign bytrust = songs | where: "confidence", tag.key | size %}{{ bysource | plus: bytrust }} {{ tag.word }}: {{ tag.meaning }}{% unless forloop.last %}<br>
+{% endunless %}{% endfor %}</p>
+{% assign artists = "Natural Snow Buildings,TwinSisterMoon" | split: "," %}{% for artist in artists %}<h2>{{ artist }}</h2>
+<p>{% for album in albums %}{% if album.artist contains artist %}{{ album.year }} <a href="{{ album.url }}">{{ album.title | escape }}</a><br>
+{% endif %}{% endfor %}</p>
+{% endfor %}
+{% assign thanks = songs | where_exp: "song", "song.thanks" | map: "thanks" | join: "," | split: "," | uniq %}{% if thanks.size > 0 %}<h2>Thanks</h2>
+<p>{{ thanks | join: ", " | escape }}</p>{% endif %}

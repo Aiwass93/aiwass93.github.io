@@ -1,5 +1,8 @@
 url: "https://aiwass93.github.io"
-collections: [gallery, fun_facts]
+collections:
+  gallery: {}
+  fun_facts: {}
+  nsb: {output: true, permalink: "/nsb/:path/"}
 exclude: [README.md, Gemfile]
 kramdown:
   hard_wrap: true

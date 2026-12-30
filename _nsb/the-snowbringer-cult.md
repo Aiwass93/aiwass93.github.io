@@ -1,0 +1,37 @@
+---
+layout: album
+title: "The Snowbringer Cult"
+artist: ["Isengrind", "TwinSisterMoon", "Natural Snow Buildings"]
+year: 2008
+archive: "https://fs.battlegodsworshippers.com/nsb/Natural%20Snow%20Buildings/2008-04%20-%20The%20Snowbringer%20Cult/"
+tracks:
+  - "# Isengrind"
+  - "1.01 From Icy Lands"
+  - "1.02 To Ride with Holle"
+  - "1.03 Skull Ornaments"
+  - "1.04 His Winterbed"
+  - "1.05 Cat's Cradles"
+  - "1.06 Wooden False Face"
+  - "1.07 Sun Disk Wand"
+  - "1.08 Anima Sola"
+  - "# TwinSisterMoon"
+  - "1.09 Amantsokan"
+  - "1.10 [The Spears of the Wolf](/nsb/the-snowbringer-cult/the-spears-of-the-wolf/)"
+  - "1.11 Order of the Dreamt"
+  - "1.12 [Spells](/nsb/the-snowbringer-cult/spells/)"
+  - "1.13 [Water Barrier](/nsb/the-snowbringer-cult/water-barrier/)"
+  - "1.14 [Bones Memories](/nsb/the-snowbringer-cult/bones-memories/)"
+  - "1.15 [Kingdom of the Sea](/nsb/the-snowbringer-cult/kingdom-of-the-sea/)"
+  - "1.16 Understars"
+  - "# Natural Snow Buildings"
+  - "2.01 Resurrect Dead on Planet Six"
+  - "2.02 [Bear Hunting](/nsb/the-snowbringer-cult/bear-hunting/)"
+  - "2.03 Ongon's Rattle"
+  - "2.04 Inuk's Song"
+  - "2.05 [Snowbringer Cult](/nsb/the-snowbringer-cult/snowbringer-cult/)"
+  - "2.06 Nieve Sacra"
+  - "2.07 Gone"
+  - "2.08 Salt Signs"
+  - "2.09 [The Desert Has Eyes](/nsb/the-snowbringer-cult/the-desert-has-eyes/)"
+  - "2.10 They Do Not Come Knocking There Anymore"
+---

@@ -47,23 +47,7 @@ Some kinds of films: like Possession (1981), Funeral Parade of Roses (1969). the
 
 ### The origin of my names
 
-**John**: It was from the folk song "Cruel Brother" by TwinSisterMoon (Mehdi):
-
-*And her father mounted her on her horse*
-*Her brother led her to the course*
-*And he's taken a blade both long and sharp*
-*He's pierced the bonnie bride to the heart*
-
-*Led me gently upon the hill*
-*There I'll sit and make my will*
-*Oh what will you leave to your father dear*
-*Bonnie white stead that brought me here*
-
-*What will you leave to your mother dear*
-*Bloody robes that I do wear*
-*And what will you leave to your brother John*
-*Gallows tree for to hang him on*
-
+**John**: It was from the folk song [Cruel Brother](/nsb/when-stars-glide-through-solid/cruel-brother/) by TwinSisterMoon (Mehdi).
 Piercing his sister to the heart out of her disrespect, John is one of us!
 
 **John Cake**: I found it's very funny that John Cale and John Cage, the two great musicians, names are both "John Ca_e", so I made my own one (earlier than the name John).

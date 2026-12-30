@@ -2,7 +2,7 @@
 <html lang="{{ page.lang | default: 'en' | escape }}">
 <meta charset=utf-8>
 <meta name=viewport content="width=device-width">
-<title>{{ page.title | escape }}</title>
+<title>{{ page.title | escape }}{% if page.artist %} - {{ page.artist | join: ", " | escape }}{% endif %}</title>
 <link rel=icon href="/assets/images/icon.png">
 <link rel=alternate type="application/atom+xml" href="/feed.xml">
 <style>
@@ -18,4 +18,4 @@ img[src^="/assets/buttons/"]{max-width:100%;max-height:none;image-rendering:pixe
 </style>
 {% include look.html %}
 {{ content }}
-{% unless page.url == "/" %}<p><a href="/">back</a></p>{% endunless %}
+{% unless page.url == "/" %}<p><a href="{% if page.collection == "nsb" %}..{% else %}/{% endif %}">back</a></p>{% endunless %}

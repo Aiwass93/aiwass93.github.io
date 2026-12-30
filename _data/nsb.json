@@ -1,0 +1,9 @@
+[
+  {"key": "official", "word": "printed", "meaning": "on official booklets"},
+  {"key": "reference", "word": "compared", "meaning": "checked against another text (e.g. a cover)"},
+  {"key": "transcription", "word": "by ear", "meaning": "don't have text to check against"},
+  {"key": "certain", "word": "stone", "meaning": "oll-correct!"},
+  {"key": "high", "word": "ice", "meaning": "I believe it's mostly correct and very close to their original words & ideas"},
+  {"key": "medium", "word": "snow", "meaning": "few words are open"},
+  {"key": "low", "word": "fog", "meaning": "much is open"}
+]

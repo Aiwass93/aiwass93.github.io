@@ -1,0 +1,9 @@
+---
+layout: default
+---
+<h1>{{ page.title | escape }}</h1>
+<p>{{ page.artist | join: ", " | escape }}{% if page.year %}, {{ page.year }}{% endif %}</p>
+<p>{% for track in page.tracks %}{% assign mark = track | slice: 0, 2 %}{% if mark == "# " %}{% unless forloop.first %}</p>
+<p>{% endunless %}{{ track | remove_first: "# " | escape }}{% elsif track contains "](" %}{% assign parts = track | replace: "](", "[" | split: "[" %}{{ parts[0] }}<a href="{{ parts[2] | remove: ")" }}">{{ parts[1] | escape }}</a>{% else %}{{ track | escape }}{% endif %}{% unless forloop.last %}<br>
+{% endunless %}{% endfor %}</p>
+{% if page.archive %}<p><a href="{{ page.archive | escape }}">listen</a></p>{% endif %}
