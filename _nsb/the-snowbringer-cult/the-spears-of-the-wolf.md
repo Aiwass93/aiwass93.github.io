@@ -22,3 +22,4 @@ elsewhere: "Genius, 2026-12"
 
 ### note
 Native American myths: the World Turtle at the beginning, thunderbirds against underground snakes at the end
+by the way, I love "Flew the land and used it's child / To reach the great ice age" SO MUCH sadly it seems not correct

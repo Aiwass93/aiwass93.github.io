@@ -14,6 +14,6 @@ confidence: high
 `28:45` But your face will remain a mystery
 `28:55` Draw the signs on the ground
 `28:58` Cut the words on your skin
-And shout and sing
+And chant and sing
 `29:08` Put your wrist in my mouth
 `29:12` I will drag ghosts out of your body
