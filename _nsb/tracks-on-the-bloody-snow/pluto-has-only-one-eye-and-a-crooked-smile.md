@@ -11,9 +11,9 @@ confidence: low
 `1:20` il y a très longtemps.
 
 [Spoken]
-`2:53` On this [grey/great] day of summer,
+`2:53` On this [great/grey/late] day of summer,
 `2:55` birds are flying all over the sky.
-`2:58` I tried to catch one of these, and my arrow falls far.
+`2:58` I tried to catch one of these, and my arrow [falls far/goes fast].
 `3:03` She was sitting near the pine tree,
 `3:05` reading a book too big for her tiny hands.
 `3:08` She was looking at me, like she could see what people have never seen in me.

@@ -12,7 +12,7 @@ elsewhere: "Genius, 2026-12"
 `0:17` This motherfucker gets out alive of this hole
 `0:25` With all these killers all around
 `0:34` There are tracks on the bloody snow
-`0:42` And I just wonder how
+`0:42` And I wonder how
 `0:50` This motherfucker gets out alive of this hole
 `0:58` With all these killers around
 `1:06` All these motherfuckers got out alive of this hole

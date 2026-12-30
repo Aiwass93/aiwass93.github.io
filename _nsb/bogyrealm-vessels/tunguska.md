@@ -7,7 +7,7 @@ source: transcription
 confidence: high
 ---
 `0:00` Run around among the crippled trees
-`0:09` The shadows slide beyond what you can see
+`0:09` The shadows lie beyond what you can see
 `0:18` A cut on the trunk is what you will find
 `0:27` A hole in which you can bury your past
 `0:36` It's carved on your back

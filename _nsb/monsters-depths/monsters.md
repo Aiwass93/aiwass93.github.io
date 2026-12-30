@@ -19,8 +19,8 @@ confidence: medium
 `1:46` Voices in one body
 `1:54` The voices in your head
 `1:59` They hate [?]
-`2:06` Who is your god
-`2:10` You think about what you need to be free
+`2:06` Close your eyes
+`2:10` And think about me
 `2:18` And breathe out
 `2:22` It will come out as steam
 

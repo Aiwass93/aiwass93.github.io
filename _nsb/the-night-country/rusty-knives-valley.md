@@ -7,7 +7,7 @@ source: transcription
 confidence: high
 ---
 `3:24` And the sun dried the flood inside him
-`3:39` His burnt bones are the only remains of the scene
+`3:39` His burnt bones are the only remains of the [scene/sin]
 `3:53` A knife, rusty, still stuck somewhere on the ground
 `4:07` This milestone of your reign
 Crying this drowning sound

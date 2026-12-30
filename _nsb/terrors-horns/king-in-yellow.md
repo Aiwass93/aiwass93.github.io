@@ -6,7 +6,7 @@ album: "Terror's Horns"
 source: transcription
 confidence: high
 ---
-`0:05` Moon child
+`0:05` Oh child
 `0:15` Find your way back home
 `0:29` In the skies
 `0:38` Among the stars

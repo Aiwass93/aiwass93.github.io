@@ -16,8 +16,8 @@ confidence: medium
 `0:49` Will rise from the ground
 
 `2:04` [My child, have you dived/Why should you dive] so deep, cried tears
-`2:12` The living field
-Carries the weight of an aging tree
+`2:12` [The living field/The wheat in your field]
+Carries the weight of [an aging tree/ancient dreams]
 `2:22` That cancer will eat
 `2:25` Your young harvest and pour out
 `2:32` Your hopes in bloom
