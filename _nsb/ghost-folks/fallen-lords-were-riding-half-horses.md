@@ -4,7 +4,7 @@ title: "Fallen Lords Were Riding Half Horses"
 artist: "Natural Snow Buildings"
 album: "Ghost Folks"
 source: reference
-confidence: medium
+confidence: high
 ---
 `10:18` A poem.
 `10:21` What shall I sing to my lord from my window?

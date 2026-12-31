@@ -15,8 +15,8 @@ confidence: medium
 `2:05` who work for years and years for nothing and never getting ahead.
 `2:08` Or people in college, because I had to quit school, because I got so fucking paranoid,
 `2:13` because after Kent State, after Kent State, I realized that I could put on a cheerleader sweater and an "I Love America" pin,
-`2:19` and the people that were shooting wouldn't even aim, and it wouldn't do me any good.
-`2:22` I could walk out of a classroom, be on my way to lunch,
+`2:19` and the people who were shooting weren't even aiming, and it wouldn't do me any good.
+`2:22` I'd walk out of a classroom, be on my way to lunch,
 `2:24` and get killed just as easily as if I was in the front line of a barricade, a demonstration.
 
 ### note

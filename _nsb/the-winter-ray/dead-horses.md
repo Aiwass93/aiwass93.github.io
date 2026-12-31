@@ -23,7 +23,8 @@ elsewhere: "Genius, 2026-12"
 `8:29` and it was too big for that.
 `8:31` At least a foot and a half across, and I was purty well close to it.
 `8:37` There was no noise, no sign of nothin' but that one light.
-`8:42` And it gradually went out, just like you would turn the lights out on a car.
+`8:42` And it gradually went out, just like you would turn the lights out on a car,
+`8:47` and they would just gradually go out.
 `8:50` I don't know what it was.
 `8:52` [Mary Hufford:] Wow.
 `8:54` [Howard Miller:] It didn't scare me or anything. Dogs didn't pay no attention to it.

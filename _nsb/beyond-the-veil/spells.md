@@ -4,7 +4,7 @@ title: "Spells"
 artist: "Natural Snow Buildings"
 album: "Beyond the Veil"
 source: transcription
-confidence: certain
+confidence: high
 elsewhere: "Genius, 2026-12"
 ---
 `0:04–0:12` Mark the ground where she fell ~~Marked the ground where she fell~~

@@ -4,7 +4,7 @@ title: "Demonized Nature (Reprise)"
 artist: "TwinSisterMoon"
 album: "The Hollow Mountain"
 source: reference
-confidence: high
+confidence: certain
 ---
 `21:12` Necklace of blood
 Inverted sky

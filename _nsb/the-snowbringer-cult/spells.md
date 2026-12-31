@@ -4,7 +4,7 @@ title: "Spells"
 artist: "TwinSisterMoon"
 album: "The Snowbringer Cult"
 source: transcription
-confidence: certain
+confidence: high
 elsewhere: "Genius, 2026-12"
 ---
 `1:14` Mark the ground where she fell ~~Marked the ground where she fell~~
