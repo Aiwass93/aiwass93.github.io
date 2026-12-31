@@ -12,8 +12,8 @@ body:not(:has(#times[open])) #lyrics code,body:not(:has(#elsewhere[open])) :is(#
 {% assign parts = content | split: "<h3" %}<h1>{{ page.title | escape }}</h1>
 <p>{{ page.artist | escape }}, <a href="..">{{ page.album | escape }}</a><br>
 {{ source.word }}, {{ trust.word }}</p>
-{% if content contains "<code" %}<details id="times"><summary>times</summary></details>{% endif %}
-<div><div id="lyrics">
+<div>{% if content contains "<code" %}<details id="times"><summary>times</summary></details>{% endif %}
+<div id="lyrics">
 {% if page.elsewhere %}<p id="sources">John, {{ page.elsewhere | split: ", " | last }} <del>{{ page.elsewhere | escape }}</del></p>{% endif %}
 {{ parts[0] }}
 </div></div>

@@ -10,7 +10,7 @@ elsewhere: "Genius, 2026-12"
 `0:19` As I finish my meal
 `0:23` I drop down my plate ~~I [?] my plate~~
 `0:27` Carefully replace my fork ~~Get through [?]~~
-`0:31` To break the spell
+`0:31` To break the spell ~~[someone else please figure this out I just can't do it]~~
 `0:35` It's my way of living
 `0:40` To break the spell
 `0:43` But the one who dispelled around the spell on me

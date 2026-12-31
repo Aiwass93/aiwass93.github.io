@@ -23,4 +23,4 @@ Cursing my own ancestry ~~That stay by your stream~~
 `2:51` I just sit down and I feel nothing ~~I can sit down and I feel nothing~~
 `2:57` Only the bones of the raven's meal
 `3:03` I just sit down and I'm left with ~~I can sit down and I can think of~~
-`3:09` Only the bones of the raven's meal
+`3:09` Only the bones of the raven's meal ~~[Indistinguishable Lyrics] (Genius)~~

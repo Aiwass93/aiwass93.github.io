@@ -19,7 +19,7 @@ elsewhere: "Genius, 2026-12"
 `1:51` He took a knife and left her faceless skull ~~You took another life from a faceless god~~
 `2:00` He knelt down in the snow and spoke a prayer ~~You know that when he smiles, my darling~~
 `2:09` Gonna get you hung, gonna get you hung ~~They're gonna catch you up, they're gonna catch you up~~
-`2:18` Gonna get you hung for what you've done ~~Gonna catch you up for what you've done~~
+`2:18` Gonna get you hung for what you've done ~~Gonna catch you up for what you've done<br>I wasn't gonna upload this because it's missing too much but I figured at least I have something<br>so someone else'd be able to look at that and help me figure out more<br>if someone ever came to this fookin page. (SongMeanings)~~
 
 ### note
 likely Ed Gein

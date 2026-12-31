@@ -5,13 +5,14 @@ artist: "Natural Snow Buildings"
 album: "Two Sides of a Horse"
 source: transcription
 confidence: medium
+elsewhere: "Genius, 2026-12"
 ---
 [Sample]
 `0:18` 4/24/96. They looked like caterpillars, sticks that were from a popsicle stick.
-`0:25` On Wednesday, they were one quarter inch. Today, they are even bigger. They might make a cocoon.
-`0:37` 5/24/96. The butterflies have laid eggs. We have a lot. Another butterfly hatched. In a month, we could have five hun— five million butterflies.
-`0:55` We have 20 butterflies. One butterfly hatched today.
-`1:01` My class did a math problem about [a? / eggs?] [?] and the butterflies.
+`0:25` On Wednesday, they were one quarter inch. Today, they are even bigger. They might make a cocoon. ~~On Wednesday, they were a quarter inch. Today, they are even bigger~~
+`0:37` 5/24/96. The butterflies have laid eggs. We have a lot. Another butterfly hatched. In a month, we could have five hun— five million butterflies. ~~Another butterfly hatched in a month. We could have 5 hun-, 5 million butterflies~~
+`0:55` We have 20 butterflies. One butterfly hatched today. ~~We have 3 butterflies. 1 butterfly hatched today...~~
+`1:01` My class did a math problem about [a? / eggs?] [?] and the butterflies. ~~(not done yet, somebody else please add backing vocals)~~
 `1:11` The size of the eggs are very small.
 `1:17` 5/28/96. In the tent, a butterfly got stuck underneath the tent.
 `1:28` Some of the eggs have hatched in some caterpillars.

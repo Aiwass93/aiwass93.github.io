@@ -5,8 +5,9 @@ artist: "Natural Snow Buildings"
 album: "Tracks on the Bloody Snow"
 source: transcription
 confidence: high
+elsewhere: "Genius, 2026-12"
 ---
-`0:38` I remind myself
+`0:38` I remind myself ~~[To be transcribed]~~
 `0:49` Of the hollow walls in my uncle's house
 `0:58` In which all kind
 `1:08` Of insanity has found shelter

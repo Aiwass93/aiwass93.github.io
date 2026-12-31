@@ -14,4 +14,4 @@ elsewhere: "Genius, 2026-12"
 `5:26` And the wings of the bird can open your mouth ~~And the wings of the bird gallop on your house~~
 `5:34` The snow on the treetops glow like a star ~~The snow on the trees [?] glow like a star~~
 `5:42` And the crystal bird, singing for your death ~~And the crystal bird, seeing from your death~~
-`5:50` Sticking to your face, replacing your eyes ~~Sticking to your face, replacing your end~~
+`5:50` Sticking to your face, replacing your eyes ~~Sticking to your face, replacing your end<br>oh shite. I thought this was instrumental when I posted it, I didn't listen long enough to realize there was singing. (SongMeanings)~~
