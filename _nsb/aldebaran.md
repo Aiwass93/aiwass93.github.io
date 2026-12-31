@@ -27,7 +27,7 @@ tracks:
   - "20 Cydonia"
   - "21 Tiny Kings of Kadath"
   - "22 Astral Plane Temple"
-  - "23 God's Fossil"
+  - "23 [God's Fossil](/nsb/aldebaran/gods-fossil/)"
   - "24 Aldebaran, Cannibal Sun"
   - "25 The Drowned Church"
 ---

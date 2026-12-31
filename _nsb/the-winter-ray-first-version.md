@@ -8,7 +8,7 @@ tracks:
   - "1.01 Nikola Tesla"
   - "1.02 [Brighton Beach](/nsb/the-winter-ray/brighton-beach/)"
   - "1.03 [Dead Horses](/nsb/the-winter-ray/dead-horses/)"
-  - "1.04 Untitled"
+  - "1.04 [Untitled](/nsb/the-winter-ray-first-version/untitled/)"
   - "1.05 [Ethyl Bromoacetate / Please, Hold My Hand in Darkness](/nsb/the-winter-ray/ethyl-bromo-acetate/)"
   - "1.06 [The Cruel Carpenter](/nsb/the-winter-ray-first-version/the-cruel-carpenter/)"
   - "1.07 [I Was Always Cold](/nsb/the-winter-ray/i-was-always-cold/)"
