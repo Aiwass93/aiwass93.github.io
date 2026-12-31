@@ -8,8 +8,7 @@ permalink: /nsb/
 <p>THE Project of transcribing ALL lyrics, samples, and providing sources of Natural Snow Buildings and related project (TwinSisterMoon)</p>
 <p>All songs, arts, interview transcripts were downloaded from <a href="https://fs.battlegodsworshippers.com/nsb/">this site</a></p>
 <p>My first language is not english or french, mistakes are possible and expected, corrections are welcomed</p>
-<p><a href="/nsb/random/">random song</a><br>
-<a href="/nsb/nsb-lyrics.zip">download all lyrics (zip)</a></p>
+<p><a href="/nsb/random/">random song</a> <a href="/nsb/nsb-lyrics.zip">download all lyrics (zip)</a></p>
 <p>{{ songs | size }} songs:<br>
 {% for tag in site.data.nsb %}{% assign bysource = songs | where: "source", tag.key | size %}{% assign bytrust = songs | where: "confidence", tag.key | size %}{{ bysource | plus: bytrust }} {{ tag.word }}: {{ tag.meaning }}{% unless forloop.last %}<br>
 {% endunless %}{% endfor %}</p>

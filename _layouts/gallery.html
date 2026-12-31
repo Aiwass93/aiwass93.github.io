@@ -2,7 +2,7 @@
 layout: default
 ---
 <h1>{{ page.title | escape }}</h1>
-<nav><a href="/gallery/">all</a>{% for gallery in site.data.galleries %} / <a href="/gallery/{{ gallery.slug }}/">{{ gallery.title | escape }}</a>{% endfor %}</nav>
+<nav><a href="/gallery/">all</a>{% for gallery in site.data.galleries %} <a href="/gallery/{{ gallery.slug }}/">{{ gallery.title | escape }}</a>{% endfor %}</nav>
 {% assign items = site.gallery | sort: "slug" %}{% assign pinned = items | where: "pinned", true %}
 {% assign groups = pinned | concat: items | group_by_exp: "item", "item.group | default: item.slug" %}
 {% for group in groups %}{% assign members = group.items | uniq %}{% for item in members %}{% if page.tag == nil or item.tags contains page.tag %}

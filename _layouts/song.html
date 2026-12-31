@@ -26,8 +26,7 @@ why:
 {{ site.url }}{{ page.url }}{% endcapture %}
 <div id="quick-intro">
 <a href="https://github.com/Aiwass93/aiwass93.github.io/issues/new?title={{ title | url_encode }}&amp;body={{ body | url_encode }}">I hear something else</a>
-{% if page.elsewhere %}<span aria-hidden="true">/</span>
-<details id="elsewhere"><summary>compare with other versions online</summary></details>{% endif %}
+{% if page.elsewhere %}<details id="elsewhere"><summary>compare with other versions online</summary></details>{% endif %}
 </div>
 {% if page.elsewhere %}<script>
 if (location.hash === '#compare') document.getElementById('elsewhere').open = true;
