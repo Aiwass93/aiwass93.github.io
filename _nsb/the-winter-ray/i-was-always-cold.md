@@ -10,11 +10,11 @@ confidence: medium
 `9:06` Mary and I are at the Little League park with all of, uh, the community people and the other communities,
 `9:13` and it's at the mouth of Packsville, which has always been my home.
 `9:18` And most of the people have left Packsville when Massey Coal Services moved in about eight years ago.
-`9:24` There are two families left, Mr. [Comshaw?] and my family home.
+`9:24` There are two families left, Mr. Cottrell and my family home.
 `9:30` And if you go above the ballpark, you will see all company-owned houses.
-`9:35` My home and Mr. [Comshaw?]'s are the only privately owned homes there.
+`9:35` My home and Mr. Cottrell's are the only privately owned homes there.
 `9:39` It's pretty sad seeing everyone leave Packsville.
-`9:43` They've all [went/moved] to Dry Creek and other areas,
+`9:43` They've all went to Dry Creek and other areas,
 `9:46` but they are now, uh, under fire from Massey Coal again.
 `9:51` And now these people are saying, "What am I gonna do?
 `9:54` I have no place to go."
@@ -36,5 +36,4 @@ confidence: medium
 `10:29` I don't wanna see it end either.
 
 ### note
-Coal River Folklife Collection, West Virginia, 2000 (Library of Congress)
-likely Judy Bonds, who fought the coal company there
+Judy Bonds, who fought the coal company there: [Depopulation of Packsville](https://www.loc.gov/item/cmns000038/), West Virginia, 2000 (Library of Congress)

@@ -12,16 +12,16 @@ confidence: medium
 `0:37` 5/24/96. The butterflies have laid eggs. We have a lot. Another butterfly hatched. In a month, we could have five hun— five million butterflies.
 `0:55` We have 20 butterflies. One butterfly hatched today.
 `1:01` My class did a math problem about [a? / eggs?] [?] and the butterflies.
-`1:10` The size is [?] inch long. They eat [?].
-`1:22` A butterfly got stuck underneath the tent.
+`1:11` The size of the eggs are very small.
+`1:17` 5/28/96. In the tent, a butterfly got stuck underneath the tent.
 `1:28` Some of the eggs have hatched in some caterpillars.
 `1:33` The caterpillars are so tiny, they are only one inch.
-`1:39` Half of— of— of the butterflies...
-`1:50` ...have at least a hundred eggs on [the?] [?].
-`2:02` Some of the butterflies have [died/dead?].
-`2:08` Butterflies have lots of different colors on them, but butterflies are insects.
+`1:39` The tall— [?] All the butterflies have [?]
+`1:52` ...have at least a hundred eggs on [the?] [?].
+`2:02` 6/7/96. Some of the butterflies have died.
+`2:08` Butterflies have lots of [shapes/things] and colors on them. But butterflies are insects.
 `2:15` Yesterday they were climbing to the top.
-`2:21` [I can't think now?]
+`2:23` I [can't/can] see them.
 `2:25` They are so big. They will make a cocoon soon, and they [will turn into a butterfly?].
 `2:44` Today they are much bigger. They are— they were yesterday.
 `2:51` Today I know that one will make a cocoon very soon.

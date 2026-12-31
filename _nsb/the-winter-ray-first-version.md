@@ -18,7 +18,7 @@ tracks:
   - "2.02 Broadcast"
   - "2.03 Microchip Little Children"
   - "2.04 [The Fake and Sad Lonely Gunner](/nsb/the-winter-ray/the-fake-and-sad-lonely-gunman/)"
-  - "2.05 Mae Brussel / \"Every Third World Country\" / Counter-Insurgency & Agent-Provocateur / Toward a Psycho-Civilized Society"
+  - "2.05 [Mae Brussel / \"Every Third World Country\" / Counter-Insurgency & Agent-Provocateur / Toward a Psycho-Civilized Society](/nsb/the-winter-ray-first-version/mae-brussel/)"
   - "2.06 [Broadcast / \"I Can't Hide You From the Government\"](/nsb/the-winter-ray-first-version/broadcast-i-cant-hide-you-from-the-government/)"
   - "2.07 [Places of Detention](/nsb/the-winter-ray/places-of-detention/)"
   - "2.08 Unmanned Helicopters & Microwave Fly All Around Your Head"

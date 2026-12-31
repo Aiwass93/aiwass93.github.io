@@ -28,6 +28,6 @@ tracks:
   - "2.11 [Away, My Ghosts](/nsb/the-dance-of-the-moon-and-the-sun/away-my-ghosts/)"
   - "2.12 My Bones Are Yours"
   - "2.13 [Search for Me](/nsb/the-dance-of-the-moon-and-the-sun/search-for-me/)"
-  - "2.14 Tunneling Into the Structure Until It Falls"
+  - "2.14 [Tunneling Into the Structure Until It Falls](/nsb/the-dance-of-the-moon-and-the-sun/tunneling-into-the-structure-until-it-falls/)"
   - "2.15 [Remains in the Ditch of the Dead](/nsb/the-dance-of-the-moon-and-the-sun/remains-in-the-ditch-of-the-dead/)"
 ---

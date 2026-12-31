@@ -12,7 +12,7 @@ tracks:
   - "05 Blood Meridian"
   - "06 To Break Into Old Houses (And Never Get Caught)"
   - "07 The Ladder"
-  - "08 Solomon"
+  - "08 [Solomon](/nsb/the-ladder/solomon/)"
   - "09 Black Lanterns"
   - "10 16 Girls in a Hole"
 ---
