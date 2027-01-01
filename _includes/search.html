@@ -1,0 +1,9 @@
+<style>
+form [name=q]{box-sizing:border-box;width:200px;max-width:100%}
+form span{display:inline-block;vertical-align:-2px}
+form [type=checkbox]{margin-right:0}
+</style>
+{% assign fields = "album,song,lyrics,notes" | split: "," %}<div><form action="/nsb/search/" autocomplete="off">
+<input name="q" aria-label="search"> <button>search</button>&nbsp;
+<span>{% for field in fields %}<label><input type="checkbox" name="{{ field }}" checked> {{ field }}</label>{% unless forloop.last %} {% endunless %}{% endfor %}</span>
+</form></div>

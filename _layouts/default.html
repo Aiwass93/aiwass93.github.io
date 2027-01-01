@@ -18,4 +18,4 @@ img[src^="/assets/buttons/"]{max-width:100%;max-height:none;image-rendering:pixe
 </style>
 {% include look.html %}
 {{ content }}
-{% unless page.url == "/" %}<p><a href="{% if page.collection == "nsb" %}..{% else %}/{% endif %}">back</a></p>{% endunless %}
+{% unless page.url == "/" %}<p><a href="{% if page.collection == "nsb" or page.url == "/nsb/search/" %}..{% else %}/{% endif %}">back</a></p>{% endunless %}

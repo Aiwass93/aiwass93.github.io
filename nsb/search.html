@@ -1,0 +1,81 @@
+---
+layout: default
+title: search
+permalink: /nsb/search/
+---
+{% assign albums = site.nsb | where: "layout", "album" | sort: "year", "last" %}
+<style>
+section{margin:1em 0}
+.line{margin-left:1.5em}
+a:not([href]){color:inherit}
+</style>
+<h1>search</h1>
+{% include search.html %}
+<noscript><p>this needs JavaScript, here are all the songs</p></noscript>
+<p id="result" hidden></p>
+{% for album in albums %}{% assign tracks = album.tracks | join %}<section>
+<div>{{ album.year }} <a{% if tracks contains "](" %} data-href="{{ album.url }}"{% endif %}>{{ album.title | escape }}</a></div>
+{% for track in album.tracks %}{% assign mark = track | slice: 0, 2 %}{% if track contains "](" %}{% if track contains album.url %}{% assign parts = track | replace: "](", "[" | split: "[" %}{% assign url = parts[2] | remove: ")" %}{% assign song = site.nsb | where: "url", url | first %}{% assign text = song.content | remove: ' class="language-plaintext highlighter-rouge"' | split: "<h3" %}<div data-tags="{{ song.source }} {{ song.confidence }}">{{ parts[0] }}<a href="{{ url }}">{{ parts[1] | escape }}</a><template>{{ text[0] }}</template><template>{% if text[1] %}<h3{{ text[1] }}{% endif %}</template></div>
+{% endif %}{% elsif mark != "# " %}<div>{{ track | escape }}</div>
+{% endif %}{% endfor %}</section>
+{% endfor %}
+<script>
+{
+  const params = new URLSearchParams(location.search), query = params.get('q') || '';
+  const tag = {{ site.data.nsb | jsonify }}.find(tag => tag.word === params.get('tag'));
+  const boxes = [...document.querySelectorAll('form [type=checkbox]')], result = document.getElementById('result');
+  if (boxes.some(box => params.has(box.name))) for (const box of boxes) box.checked = params.has(box.name);
+  document.querySelector('[name=q]').value = query;
+  const [inAlbum, inSong, inLyrics, inNotes] = boxes.map(box => box.checked);
+
+  const fold = text => text.normalize('NFD').replace(/\p{M}/gu, '').toLowerCase().replaceAll('&', ' and ');
+  const join = text => text.replace(/['‘’-]/g, '');
+  const words = (join(fold(query)).match(/[\p{L}\p{N}]+/gu) || []).map(word => new RegExp(`(?<![a-z0-9])${word}`));
+  const hits = text => words.filter(word => word.test(`${join(fold(text))} ${fold(text)}`));
+  const lines = ({content}) => {
+    for (const other of content.querySelectorAll('h3, code')) other.remove();
+    for (const wrong of content.querySelectorAll('del')) wrong.replaceWith('\t', wrong.textContent.replaceAll('\n', ' '));
+    return content.textContent.split('\n').map(line => line.split('\t').map(text => text.trim()));
+  };
+  const albums = [...document.querySelectorAll('section')].map(album => [album, ...album.children]);
+  const nothing = () => albums.every(([album]) => album.hidden);
+
+  const search = loose => {
+    for (const [album, title, ...tracks] of albums) {
+      const link = title.querySelector('a'), inTitle = inAlbum ? hits(title.textContent) : [];
+      album.hidden = inTitle.length < words.length;
+      if (!album.hidden && link.dataset.href) link.href = link.dataset.href;
+      for (const track of tracks) {
+        const inName = inSong ? hits(track.textContent) : [];
+        const texts = [...track.querySelectorAll('template')].filter((_, n) => [inLyrics, inNotes][n]).flatMap(lines)
+          .map(([right, wrong = '']) => ({right, found: hits(loose ? `${right} ${wrong}` : right)}));
+        const most = loose ? Math.max(2, ...texts.map(text => text.found.length)) : words.length;
+        const shown = new Set(texts.filter(text => text.right && text.found.length === most).map(text => text.right));
+        track.hidden = loose ? new Set([...inTitle, ...inName, ...texts.flatMap(text => text.found)]).size < words.length
+          : inName.length < words.length && !shown.size;
+        if (track.hidden) continue;
+        album.hidden = false;
+        for (const line of shown) track.append(Object.assign(document.createElement('div'), {className: 'line', textContent: line}));
+      }
+    }
+  };
+
+  if (tag) {
+    const songs = new Set();
+    for (const [album, , ...tracks] of albums) {
+      for (const track of tracks) {
+        track.hidden = !track.dataset.tags?.split(' ').includes(tag.key);
+        if (!track.hidden) songs.add(track.querySelector('a').href);
+      }
+      album.hidden = tracks.every(track => track.hidden);
+    }
+    result.textContent = `${songs.size} ${tag.word}: ${tag.meaning}`;
+    result.hidden = false;
+  } else if (words.length) {
+    search(false);
+    if (nothing()) search(true);
+    result.textContent = 'nothing found';
+    result.hidden = !nothing();
+  }
+}
+</script>
