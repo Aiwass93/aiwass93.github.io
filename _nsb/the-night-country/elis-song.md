@@ -14,4 +14,3 @@ elsewhere: "Genius, 2026-12"
 
 ### note
 Eli and Oskar from John Ajvide Lindqvist's Let the Right One In
-These beautiful words had me in tears, so romantic

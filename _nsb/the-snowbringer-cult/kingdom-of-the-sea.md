@@ -23,4 +23,4 @@ elsewhere: "Genius, 2026-12"
 `1:29` Whisper my name softly ~~And spurn my name softly~~
 
 ### note
-last verse is likely the Morgans, the sea people of Breton folklore who marry mortals. this track is so romantic
+last verse is likely the Morgans, the sea people of Breton folklore who marry mortals

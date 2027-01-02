@@ -26,6 +26,3 @@ confidence: high
 `6:43` Kill to please your own god
 `6:51` Kill to please your own god
 `6:59` Kill to please your own god
-
-### note
-Kill to please your own god

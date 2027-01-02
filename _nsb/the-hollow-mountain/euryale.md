@@ -14,4 +14,4 @@ confidence: high
 `20:14` Your mirror shield kept the image of her smile
 
 ### note
-Perseus and the Gorgons (Euryale is Medusa's sister) (this song is so beautiful)
+Perseus and the Gorgons (Euryale is Medusa's sister)

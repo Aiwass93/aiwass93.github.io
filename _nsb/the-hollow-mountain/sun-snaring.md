@@ -14,4 +14,4 @@ confidence: high
 `0:59` On his way back home
 
 ### note
-the myth of the snared sun, like Māui and his sister's hair (MEHDI WENT INSANE ON THIS ONE)
+the myth of the snared sun, like Māui and his sister's hair

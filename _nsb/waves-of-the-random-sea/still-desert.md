@@ -27,4 +27,4 @@ confidence: high
 `13:40` Your home is where you're happy
 
 ### note
-The big Charles Manson, Home Is Where You're Happy
+Charles Manson, Home Is Where You're Happy

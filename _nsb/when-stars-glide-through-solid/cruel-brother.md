@@ -24,4 +24,3 @@ confidence: certain
 ### note
 traditional, The Cruel Brother (Child 11)
 liner notes: “All songs by TwinSisterMoon, except words of “Cruel Brother”, trad.”
-John is a real motherfucking G's love him this song is where I got my name from

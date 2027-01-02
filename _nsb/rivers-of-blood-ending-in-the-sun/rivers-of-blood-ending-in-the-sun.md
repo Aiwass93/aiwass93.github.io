@@ -12,4 +12,4 @@ confidence: high
 `0:40` That's what the sun needs to live
 
 ### note
-Aztec sacrifice: hearts and blood to feed the sun (THIS IS SO COOL)
+Aztec sacrifice: hearts and blood to feed the sun

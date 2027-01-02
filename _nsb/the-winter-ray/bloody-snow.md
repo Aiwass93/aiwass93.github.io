@@ -25,6 +25,3 @@ elsewhere: "Genius, 2026-12"
 `3:00` And they aren't surely mine ~~And they are surely mine~~
 `3:09` With all these killers all around
 `3:18` There are tracks on the bloody snow
-
-### note
-Motherfucker
